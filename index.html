@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Raniah | Mahasiswa Sistem Informasi UNTAN &amp; Catatan PARTISI</title>
+  <meta name="description"
+    content="Portofolio resmi Raniah - Mahasiswa S1 Sistem Informasi FMIPA Universitas Tanjungpura (UNTAN) dilengkapi dengan Blog Kotak-Kotak Rangkuman Seluruh Materi Kaderisasi (PARTISI 1 & 2).">
+  <meta name="author" content="Raniah">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS (Futuristic Cyber Blue) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Efek Animasi Garis Latar Belakang Rapi & Terstruktur (Clean Cyber Architectural Grid) -->
+  <div class="cyber-bg-lines" aria-hidden="true">
+    <!-- Garis Grid Horizontal Rapi & Simetris -->
+    <div class="cyber-line-h grid-h-1"></div>
+    <div class="cyber-line-h grid-h-2"></div>
+    <div class="cyber-line-h grid-h-3"></div>
+    <div class="cyber-line-h grid-h-4"></div>
+
+    <!-- Garis Grid Vertikal Simetris (Kiri, Poros Tengah, Kanan) -->
+    <div class="cyber-line-v grid-v-left"></div>
+    <div class="cyber-line-v grid-v-center"></div>
+    <div class="cyber-line-v grid-v-right"></div>
+
+    <!-- Pulsa Cahaya Halus Meluncur Sepanjang Jalur Garis Lurus -->
+    <div class="cyber-pulse-glow pulse-track-1"></div>
+    <div class="cyber-pulse-glow pulse-track-2"></div>
+  </div>
+
+  <!-- Toast Notifikasi (Untuk Salin Email / Kontak) -->
+  <div id="toastNotification" class="toast-cyber" role="alert" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Teks berhasil disalin ke clipboard!</span>
+  </div>
+
+  <!-- 2. NAVBAR STICKY -->
+  <header class="navbar-wrapper" id="navbarWrapper">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#home" class="nav-brand">
+        <div class="brand-badge-icon">
+          <i class="fa-solid fa-laptop-code"></i>
+        </div>
+        <div class="brand-text-col">
+          <span class="brand-name">Raniah</span>
+          <span class="brand-tag">Sistem Informasi • UNTAN</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi -->
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Beranda</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link"><i class="fa-solid fa-user-astronaut"></i> Tentang
+            Saya</a></li>
+        <li class="nav-item"><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Riwayat
+            &amp; Keterampilan</a></li>
+        <li class="nav-item"><a href="#partisi" class="nav-link nav-partisi-highlight"><i
+              class="fa-solid fa-cubes-stacked"></i> Catatan PARTISI</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Kontak</a></li>
+      </ul>
+
+      <!-- Tombol Hamburger Mobile -->
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka navigasi mobile" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 3. HERO SECTION (PERSIS REFERENSI BIRU TEKNOLOGI DENGAN FOTO LINGKARAN ASLI RANIAH) -->
+    <section class="cyber-hero-section" id="home">
+      <div class="container">
+        <div class="hero-glass-container">
+
+          <div class="hero-content-grid">
+
+            <!-- Kolom Teks Kiri -->
+            <div class="hero-text-col">
+              <div class="hero-subtitle-badge-row">
+                <span class="hero-role-text">Halo, Saya Raniah 👋</span>
+                <span class="hero-tag-pill">
+                  <i class="fa-solid fa-id-card-clip"></i> Mahasiswa Sistem Informasi | Antusias UI/UX
+                </span>
+              </div>
+
+              <h1 class="hero-main-title">
+                Sistem Informasi<br>FMIPA UNTAN
+              </h1>
+
+              <p class="hero-bio-desc">
+                Selamat datang di website portofolio pribadi saya. Saya mahasiswi aktif <strong>S1 Sistem Informasi,
+                  Fakultas MIPA, Universitas Tanjungpura</strong>. Memiliki ketertarikan mendalam dalam analisis proses
+                bisnis dan perancangan antarmuka (UI/UX). Halaman ini juga memuat <strong>seluruh rangkuman materi
+                  kaderisasi (PARTISI 1 &amp; PARTISI 2)</strong> secara lengkap dan terstruktur.
+              </p>
+
+              <!-- Search Bar Gaya Referensi -->
+              <div class="hero-search-wrapper">
+                <div class="hero-search-box">
+                  <i class="fa-solid fa-magnifying-glass" style="color: var(--blue-sky); margin-right: 0.5rem;"></i>
+                  <input type="text" class="hero-search-input" id="heroSearchInput"
+                    placeholder="Cari materi kaderisasi PARTISI (HMSI, Etika, Public Speaking, Mental Health)...">
+                  <button type="button" class="hero-search-btn" id="btnHeroSearch" title="Cari">
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tombol Aksi (CTA) -->
+              <div class="hero-actions-group">
+                <a href="#partisi" class="btn-cyber-primary">
+                  <i class="fa-solid fa-cubes-stacked"></i>
+                  <span>Jelajahi Catatan PARTISI</span>
+                </a>
+                <a href="#contact" class="btn-cyber-outline">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>Hubungi Saya</span>
+                </a>
+                <a href="partisi.html" class="btn-cyber-outline" style="border-color: rgba(0, 240, 255, 0.4);">
+                  <i class="fa-solid fa-book-bookmark"></i>
+                  <span>Jurnal PDF / Baca Penuh</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Kolom Foto Lingkaran Kanan (Sesuai Permintaan User: Mirror Menghadap Kiri & Latar Belakang Biru Tua) -->
+            <div class="hero-avatar-col">
+              <div class="avatar-neon-frame">
+                <div class="avatar-circle-wrapper">
+                  <img src="assets/images/raniah-photo.jpg" alt="Foto Raniah - Mahasiswa Sistem Informasi UNTAN"
+                    class="avatar-circle-img" onerror="this.src='assets/images/profile-photo.png'">
+                  <div class="avatar-blue-vignette" aria-hidden="true"></div>
+                </div>
+              </div>
+
+              <!-- Status Pill Gaya "Follow" / "Online" pada Referensi -->
+              <div class="avatar-status-pill">
+                <span class="status-dot-pulse"></span>
+                <span>Mahasiswi Aktif</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KOMPONEN PROFIL PRIBADI: ABOUT, EDUCATION & PRESTASI (DESAIN KREATIF NON-KOTAK / CYBER BENTO) -->
+    <section class="bento-section" id="about">
+      <div class="container">
+
+        <!-- Header Seksi Profil & Keterampilan -->
+        <div class="section-header-center" style="margin-bottom: 2.5rem;">
+          <span class="section-kicker-tag">
+            <i class="fa-solid fa-address-card"></i> Profil &amp; Rekam Jejak
+          </span>
+          <h2 class="section-headline">Tentang Saya, Pendidikan &amp; Prestasi</h2>
+          <p class="section-subtext">
+            Dedikasi akademik mahasiswa Sistem Informasi, rekam jejak prestasi literasi, serta kompetensi teknologi
+            digital yang terus diasah.
+          </p>
+        </div>
+
+        <div class="creative-profile-layout">
+
+          <!-- BARIS 1: TENTANG SAYA (CARD ASIMETRIS KIRI) & PRESTASI DUTA LITERASI (SHOWCASE KANAN) -->
+          <div class="profile-top-grid">
+
+            <!-- Card Tentang Saya (Asymmetrical Cyber Curved) -->
+            <div class="creative-card card-about-shape">
+              <div class="card-corner-accent"></div>
+              <div class="creative-card-header">
+                <div class="creative-icon-bubble">
+                  <i class="fa-solid fa-user-astronaut"></i>
+                </div>
+                <div>
+                  <span class="creative-badge-kicker">PROFIL PRIBADI</span>
+                  <h3 class="creative-card-title">Tentang Saya</h3>
+                </div>
+              </div>
+
+              <p class="creative-body-text">
+                Saya adalah mahasiswa aktif <strong>Jurusan Sistem Informasi, Fakultas Matematika dan Ilmu Pengetahuan
+                  Alam (FMIPA), Universitas Tanjungpura</strong>, Pontianak.
+              </p>
+              <p class="creative-body-text muted">
+                Bagi saya, Sistem Informasi adalah jembatan sinergis antara kebutuhan manusia, arsitektur data, dan
+                kemajuan teknologi. Saya memiliki motivasi tinggi dalam merancang antarmuka (UI/UX) yang ramah pengguna
+                serta membangun arsitektur sistem informasi yang berdampak nyata.
+              </p>
+
+              <!-- Chip Karakter Pribadi -->
+              <div class="creative-traits-row">
+                <span class="trait-pill"><i class="fa-solid fa-sparkles"></i> UI/UX Enthusiast</span>
+                <span class="trait-pill"><i class="fa-solid fa-brain"></i> Analytical Thinking</span>
+                <span class="trait-pill"><i class="fa-solid fa-handshake"></i> Kolaboratif &amp; Teliti</span>
+              </div>
+            </div>
+
+            <!-- Card Prestasi Unggulan: Duta Literasi Sekolah (Glow Golden-Cyan Emblem) -->
+            <div class="creative-card card-achievement-shape">
+              <div class="achievement-glow-orb"></div>
+              <div class="creative-card-header">
+                <div class="creative-icon-bubble trophy-accent">
+                  <i class="fa-solid fa-trophy"></i>
+                </div>
+                <div>
+                  <span class="creative-badge-kicker kicker-gold">PENGHARGAAN &amp; PRESTASI</span>
+                  <h3 class="creative-card-title">Duta Literasi Sekolah</h3>
+                </div>
+              </div>
+
+              <div class="achievement-showcase-box">
+                <div class="achievement-medal-row">
+                  <span class="achievement-rank-pill"><i class="fa-solid fa-medal"></i> Juara &amp; Duta Terpilih</span>
+                  <span class="achievement-inst-tag">SMAN 10 Pontianak</span>
+                </div>
+                <h4 class="achievement-highlight-name">Duta Literasi Tingkat Sekolah Menengah Atas</h4>
+                <p class="achievement-desc">
+                  Mendapatkan amanah dan apresiasi sebagai Duta Literasi Sekolah di SMAN 10 Pontianak. Mempelopori
+                  kampanye minat baca siswa, mengelola sudut baca interaktif, serta aktif menginspirasi budaya menulis
+                  dan berpikir kritis di lingkungan sekolah.
+                </p>
+              </div>
+
+              <!-- Quote Refleksi Prestasi -->
+              <div class="achievement-mini-quote">
+                <i class="fa-solid fa-quote-left"></i>
+                <span>"Literasi membuka cakrawala pemikiran, mengasah kemampuan komunikasi, dan membentuk fondasi
+                  analisis yang kokoh untuk masa depan di dunia teknologi informasi."</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- BARIS 2: PENDIDIKAN FORMAL (STEPPER ELEGAN) & BAHASA / KOMUNIKASI -->
+          <div class="profile-mid-grid">
+
+            <!-- Card Riwayat Pendidikan Formal (Cyber Timeline Node) -->
+            <div class="creative-card card-edu-shape" id="education">
+              <div class="creative-card-header">
+                <div class="creative-icon-bubble">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <span class="creative-badge-kicker">REKAM JEJAK AKADEMIK</span>
+                  <h3 class="creative-card-title">Riwayat Pendidikan</h3>
+                </div>
+              </div>
+
+              <div class="cyber-stepper-wrap">
+
+                <!-- Jenjang 1: Universitas Tanjungpura -->
+                <div class="stepper-node-item active-node">
+                  <div class="stepper-indicator">
+                    <span class="stepper-dot"></span>
+                    <span class="stepper-line"></span>
+                  </div>
+                  <div class="stepper-content">
+                    <div class="stepper-heading-row">
+                      <h4 class="stepper-title">Universitas Tanjungpura</h4>
+                      <span class="stepper-status-badge">Mahasiswa Aktif</span>
+                    </div>
+                    <p class="stepper-sub">S1 Sistem Informasi (2026 - Sekarang)</p>
+                    <p class="stepper-desc">
+                      Fokus studi: Perancangan sistem informasi, rekayasa perangkat lunak, manajemen basis data,
+                      analisis proses bisnis, dan UI/UX design.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Jenjang 2: SMAN 10 Pontianak -->
+                <div class="stepper-node-item">
+                  <div class="stepper-indicator">
+                    <span class="stepper-dot dot-completed"></span>
+                  </div>
+                  <div class="stepper-content">
+                    <div class="stepper-heading-row">
+                      <h4 class="stepper-title">SMAN 10 Pontianak</h4>
+                      <span class="stepper-status-badge badge-alumni">Alumni / Lulus</span>
+                    </div>
+                    <p class="stepper-sub">Peminatan Ilmu Pengetahuan Alam (IPA)</p>
+                    <p class="stepper-desc">
+                      Memperoleh fondasi logika sains dan matematika, aktif dalam organisasi kesiswaan serta meraih
+                      predikat Duta Literasi Sekolah.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Card Bahasa & Komunikasi (Visual Radar / Progress Cards) -->
+            <div class="creative-card card-lang-shape">
+              <div class="creative-card-header">
+                <div class="creative-icon-bubble">
+                  <i class="fa-solid fa-comments"></i>
+                </div>
+                <div>
+                  <span class="creative-badge-kicker">KEMAMPUAN KOMUNIKASI</span>
+                  <h3 class="creative-card-title">Bahasa &amp; Komunikasi</h3>
+                </div>
+              </div>
+
+              <div class="lang-meters-container">
+
+                <!-- Bahasa Indonesia -->
+                <div class="lang-meter-box">
+                  <div class="lang-meter-head">
+                    <div class="lang-flag-name">
+                      <i class="fa-solid fa-earth-asia"></i>
+                      <strong>Bahasa Indonesia</strong>
+                    </div>
+                    <span class="lang-level-pill">Penutur Asli (Native)</span>
+                  </div>
+                  <p class="lang-context-text">
+                    Komunikasi lisan formal, kepenulisan esai, karya ilmiah, dan presentasi publik.
+                  </p>
+                  <div class="neon-progress-bar">
+                    <div class="progress-fill fill-100"></div>
+                  </div>
+                </div>
+
+                <!-- Bahasa Inggris -->
+                <div class="lang-meter-box">
+                  <div class="lang-meter-head">
+                    <div class="lang-flag-name">
+                      <i class="fa-solid fa-globe"></i>
+                      <strong>English (Bahasa Inggris)</strong>
+                    </div>
+                    <span class="lang-level-pill pill-intermediate">Intermediate</span>
+                  </div>
+                  <p class="lang-context-text">
+                    Pemahaman dokumentasi teknologi informasi, sintaks pemrograman, dan literatur sistem.
+                  </p>
+                  <div class="neon-progress-bar">
+                    <div class="progress-fill fill-75"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <!-- BARIS 3: KETERAMPILAN & SOFTWARE TOOLS (FIGMA, HTML, CSS, JS, PYTHON, GIT) -->
+          <div class="creative-card card-skills-shape">
+            <div class="skills-banner-header">
+              <div class="creative-card-header" style="margin-bottom: 0;">
+                <div class="creative-icon-bubble">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                  <span class="creative-badge-kicker">STACK TEKNOLOGI</span>
+                  <h3 class="creative-card-title">Keterampilan &amp; Software Tools</h3>
+                </div>
+              </div>
+              <p class="skills-header-desc">
+                Teknologi antarmuka, bahasa pemrograman, dan alat pengembangan sistem yang dikuasai maupun sedang
+                dipelajari:
+              </p>
+            </div>
+
+            <!-- Grid 6 Skills Modern -->
+            <div class="modern-skills-grid">
+
+              <!-- 1. Figma -->
+              <div class="skill-badge-card">
+                <div class="skill-badge-icon icon-figma">
+                  <i class="fa-brands fa-figma"></i>
+                </div>
+                <div class="skill-badge-info">
+                  <h4 class="skill-badge-name">Figma</h4>
+                  <span class="skill-badge-desc">UI/UX &amp; Prototyping</span>
+                </div>
+              </div>
+
+              <!-- 2. HTML -->
+              <div class="skill-badge-card">
+                <div class="skill-badge-icon icon-html">
+                  <i class="fa-brands fa-html5"></i>
+                </div>
+                <div class="skill-badge-info">
+                  <h4 class="skill-badge-name">HTML5</h4>
+                  <span class="skill-badge-desc">Semantic Markup</span>
+                </div>
+              </div>
+
+              <!-- 3. CSS (Sesuai Permintaan: CSS saja, bukan CSS3) -->
+              <div class="skill-badge-card">
+                <div class="skill-badge-icon icon-css">
+                  <i class="fa-brands fa-css3-alt"></i>
+                </div>
+                <div class="skill-badge-info">
+                  <h4 class="skill-badge-name">CSS</h4>
+                  <span class="skill-badge-desc">Responsive Design</span>
+                </div>
+              </div>
+
+              <!-- 4. JavaScript -->
+              <div class="skill-badge-card">
+                <div class="skill-badge-icon icon-js">
+                  <i class="fa-brands fa-js"></i>
+                </div>
+                <div class="skill-badge-info">
+                  <h4 class="skill-badge-name">JavaScript</h4>
+                  <span class="skill-badge-desc">Client-side Scripting</span>
+                </div>
+              </div>
+
+              <!-- 5. Python -->
+              <div class="skill-badge-card">
+                <div class="skill-badge-icon icon-python">
+                  <i class="fa-brands fa-python"></i>
+                </div>
+                <div class="skill-badge-info">
+                  <h4 class="skill-badge-name">Python</h4>
+                  <span class="skill-badge-desc">Logic &amp; Data Analysis</span>
+                </div>
+              </div>
+
+              <!-- 6. Git -->
+              <div class="skill-badge-card">
+                <div class="skill-badge-icon icon-git">
+                  <i class="fa-brands fa-git-alt"></i>
+                </div>
+                <div class="skill-badge-info">
+                  <h4 class="skill-badge-name">Git</h4>
+                  <span class="skill-badge-desc">Version Control</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. BAGIAN KHUSUS: RANGKUMAN MATERI KADERISASI (PARTISI 1 & 2 - BLOG KOTAK-KOTAK LENGKAP) -->
+    <section class="partisi-section" id="partisi">
+      <div class="container">
+
+        <!-- Header Seksi PARTISI (Diperbarui Menjadi "Catatan PARTISI") -->
+        <div class="section-header-center">
+          <span class="section-kicker-tag">
+            <i class="fa-solid fa-cubes-stacked"></i> Catatan PARTISI
+          </span>
+          <h2 class="section-headline">
+            Rangkuman Materi Lengkap PARTISI
+          </h2>
+          <p class="section-subtext">
+            Seluruh materi kaderisasi Sistem Informasi FMIPA Universitas Tanjungpura (PARTISI 1 &amp; PARTISI 2).
+          </p>
+        </div>
+
+        <!-- Filter Tabs & Pencarian Materi Real-Time -->
+        <div class="partisi-control-bar">
+          <div class="filter-tabs-row" id="partisiFilterTabs">
+            <button type="button" class="tab-filter-btn active" data-filter="all">Semua Materi (5 Sesi)</button>
+            <button type="button" class="tab-filter-btn" data-filter="partisi-1">PARTISI 1 (Keorganisasian &amp;
+              Etika)</button>
+            <button type="button" class="tab-filter-btn" data-filter="partisi-2">PARTISI 2 (Komunikasi &amp;
+              Pengembangan Diri)</button>
+          </div>
+
+          <div class="partisi-search-field">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="partisiLiveSearch" placeholder="Cari topik atau pemateri...">
+          </div>
+        </div>
+
+        <!-- BLOG GRID KOTAK-KOTAK MATERI (5 KARTU MODULAR LENGKAP) -->
+        <div class="partisi-blog-grid" id="partisiBlogGrid">
+
+          <!-- ==================== KARTU 1: PARTISI 1 - MATERI 1 ==================== -->
+          <article class="blog-card-box" data-category="partisi-1" data-id="materi-1-1">
+            <div class="blog-header-banner">
+              <span class="badge-partisi-stage">PARTISI 1</span>
+              <span class="badge-session-num">MATERI #01</span>
+            </div>
+
+            <div class="blog-card-content">
+              <div class="speaker-pill-row">
+                <i class="fa-solid fa-user-tie"></i>
+                <span class="speaker-name-text">Pemateri: Nabil Nur Fauzan</span>
+              </div>
+
+              <h3 class="blog-post-title">
+                <a href="#materi-1-1" class="btn-open-session-modal" data-session="materi-1-1">
+                  Mengenal Organisasi HMSI FMIPA Universitas Tanjungpura
+                </a>
+              </h3>
+
+              <p class="blog-summary-snippet">
+                Sejarah berdirinya HMSI, visi dan misi organisasi, serta 6 pilar struktur kepengurusan (Badan Pengawas,
+                Ketua Umum, Sekretaris, Bendahara, Staff Divisi, dan Dewan Pembimbing) sebagai wadah kreativitas
+                mahasiswa SI.
+              </p>
+
+              <div class="blog-card-action-bar">
+                <button type="button" class="btn-open-content btn-open-session-modal" data-session="materi-1-1">
+                  <span>Masuk ke Isi Materi</span>
+                  <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+                <button type="button" class="btn-modal-trigger btn-open-session-modal" data-session="materi-1-1"
+                  title="Baca Cepat">
+                  <i class="fa-solid fa-book-open"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== KARTU 2: PARTISI 1 - MATERI 2 ==================== -->
+          <article class="blog-card-box" data-category="partisi-1" data-id="materi-1-2">
+            <div class="blog-header-banner">
+              <span class="badge-partisi-stage">PARTISI 1</span>
+              <span class="badge-session-num">MATERI #02</span>
+            </div>
+
+            <div class="blog-card-content">
+              <div class="speaker-pill-row">
+                <i class="fa-solid fa-user-tie"></i>
+                <span class="speaker-name-text">Pemateri: Syukri Mar-Am, S.Kom</span>
+              </div>
+
+              <h3 class="blog-post-title">
+                <a href="#materi-1-2" class="btn-open-session-modal" data-session="materi-1-2">
+                  Alur Pengkaderan Mahasiswa Sistem Informasi
+                </a>
+              </h3>
+
+              <p class="blog-summary-snippet">
+                Memahami pentingnya kaderisasi sebagai sarana pembentukan karakter, legalitas pedoman FMIPA/HMSI/Gerbang
+                PARTISI, serta 4 alur bertahap (Orientasi, Pembinaan, Evaluasi, dan Pengukuhan).
+              </p>
+
+              <div class="blog-card-action-bar">
+                <button type="button" class="btn-open-content btn-open-session-modal" data-session="materi-1-2">
+                  <span>Masuk ke Isi Materi</span>
+                  <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+                <button type="button" class="btn-modal-trigger btn-open-session-modal" data-session="materi-1-2"
+                  title="Baca Cepat">
+                  <i class="fa-solid fa-book-open"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== KARTU 3: PARTISI 1 - MATERI 3 ==================== -->
+          <article class="blog-card-box" data-category="partisi-1" data-id="materi-1-3">
+            <div class="blog-header-banner">
+              <span class="badge-partisi-stage">PARTISI 1</span>
+              <span class="badge-session-num">MATERI #03</span>
+            </div>
+
+            <div class="blog-card-content">
+              <div class="speaker-pill-row">
+                <i class="fa-solid fa-user-tie"></i>
+                <span class="speaker-name-text">Pemateri: Devi Gusmita, S.Kom., M.Kom</span>
+              </div>
+
+              <h3 class="blog-post-title">
+                <a href="#materi-1-3" class="btn-open-session-modal" data-session="materi-1-3">
+                  Budaya Kampus, Etika, dan Tanggung Jawab Akademik dalam SI
+                </a>
+              </h3>
+
+              <p class="blog-summary-snippet">
+                Definisi Sistem Informasi, 4 prinsip etika profesi SI, serta implementasi etika bagi mahasiswa.
+              </p>
+
+              <div class="blog-card-action-bar">
+                <button type="button" class="btn-open-content btn-open-session-modal" data-session="materi-1-3">
+                  <span>Masuk ke Isi Materi</span>
+                  <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+                <button type="button" class="btn-modal-trigger btn-open-session-modal" data-session="materi-1-3"
+                  title="Baca Cepat">
+                  <i class="fa-solid fa-book-open"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== KARTU 4: PARTISI 2 - MATERI 1 ==================== -->
+          <article class="blog-card-box" data-category="partisi-2" data-id="materi-2-1">
+            <div class="blog-header-banner"
+              style="background: linear-gradient(135deg, rgba(2, 132, 199, 0.45) 0%, rgba(0, 240, 255, 0.15) 100%);">
+              <span class="badge-partisi-stage" style="background: #0284c7;">PARTISI 2</span>
+              <span class="badge-session-num">MATERI #01</span>
+            </div>
+
+            <div class="blog-card-content">
+              <div class="speaker-pill-row">
+                <i class="fa-solid fa-user-tie"></i>
+                <span class="speaker-name-text">Pemateri: Irwansyah</span>
+              </div>
+
+              <h3 class="blog-post-title">
+                <a href="#materi-2-1" class="btn-open-session-modal" data-session="materi-2-1">
+                  Public Speaking dan Teknik Komunikasi yang Efektif
+                </a>
+              </h3>
+
+              <p class="blog-summary-snippet">
+                Strategi komunikasi lisan di hadapan audiens dan teknik dasar public speaking.
+              </p>
+
+              <div class="blog-card-action-bar">
+                <button type="button" class="btn-open-content btn-open-session-modal" data-session="materi-2-1">
+                  <span>Masuk ke Isi Materi</span>
+                  <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+                <button type="button" class="btn-modal-trigger btn-open-session-modal" data-session="materi-2-1"
+                  title="Baca Cepat">
+                  <i class="fa-solid fa-book-open"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ==================== KARTU 5: PARTISI 2 - MATERI 2 ==================== -->
+          <article class="blog-card-box" data-category="partisi-2" data-id="materi-2-2">
+            <div class="blog-header-banner"
+              style="background: linear-gradient(135deg, rgba(2, 132, 199, 0.45) 0%, rgba(0, 240, 255, 0.15) 100%);">
+              <span class="badge-partisi-stage" style="background: #0284c7;">PARTISI 2</span>
+              <span class="badge-session-num">MATERI #02</span>
+            </div>
+
+            <div class="blog-card-content">
+              <div class="speaker-pill-row">
+                <i class="fa-solid fa-user-tie"></i>
+                <span class="speaker-name-text">Pemateri: Fitri</span>
+              </div>
+
+              <h3 class="blog-post-title">
+                <a href="#materi-2-2" class="btn-open-session-modal" data-session="materi-2-2">
+                  Pengembangan Diri, Pengenalan Potensi, dan Kesehatan Mental
+                </a>
+              </h3>
+
+              <p class="blog-summary-snippet">
+                Pentingnya mengenali diri sendiri melalui kompas diri, serta mengidentifikasi ketakutan dan hambatan
+                psikologis tanpa membandingkan diri dengan orang lain selama perkuliahan.
+              </p>
+
+              <div class="blog-card-action-bar">
+                <button type="button" class="btn-open-content btn-open-session-modal" data-session="materi-2-2">
+                  <span>Masuk ke Isi Materi</span>
+                  <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+                <button type="button" class="btn-modal-trigger btn-open-session-modal" data-session="materi-2-2"
+                  title="Baca Cepat">
+                  <i class="fa-solid fa-book-open"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. INFORMASI KONTAK AKTIF (EMAIL, WA, IG, LINKEDIN, KAMPUS) -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-header-center">
+          <span class="section-kicker-tag">
+            <i class="fa-solid fa-satellite-dish"></i> Hubungi Saya
+          </span>
+          <h2 class="section-headline">Informasi Kontak &amp; Jejaring</h2>
+          <p class="section-subtext">
+            Silakan hubungi saya untuk keperluan akademik perkuliahan, diskusi organisasi mahasiswa, atau jejaring
+            profesional.
+          </p>
+        </div>
+
+        <div class="contact-tiles-grid">
+
+          <!-- Email -->
+          <div class="contact-tile-card">
+            <div class="contact-icon-sphere">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <h4 class="contact-tile-title">Email</h4>
+            <p class="contact-tile-val" id="emailValText">h1101261024@student.untan.ac.id</p>
+            <button type="button" class="btn-contact-action" id="btnCopyEmail">
+              <i class="fa-regular fa-copy"></i> Salin Email
+            </button>
+          </div>
+
+          <!-- WhatsApp -->
+          <div class="contact-tile-card">
+            <div class="contact-icon-sphere">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h4 class="contact-tile-title">WhatsApp</h4>
+            <p class="contact-tile-val">+62 815-4518-6817</p>
+            <a href="https://wa.me/6281545186817" target="_blank" rel="noopener noreferrer" class="btn-contact-action">
+              <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+            </a>
+          </div>
+
+          <!-- Instagram -->
+          <div class="contact-tile-card">
+            <div class="contact-icon-sphere">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <h4 class="contact-tile-title">Instagram</h4>
+            <p class="contact-tile-val">@ywppi_</p>
+            <a href="https://www.instagram.com/ywppi_?exln=MmQxaHV5OXl1OHJz" target="_blank" rel="noopener noreferrer"
+              class="btn-contact-action">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka Profil
+            </a>
+          </div>
+
+          <!-- Institusi / Domisili -->
+          <div class="contact-tile-card">
+            <div class="contact-icon-sphere">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h4 class="contact-tile-title">Kampus UNTAN</h4>
+            <p class="contact-tile-val">FMIPA UNTAN, Pontianak</p>
+            <a href="https://maps.google.com/?q=Fakultas+MIPA+Universitas+Tanjungpura" target="_blank"
+              rel="noopener noreferrer" class="btn-contact-action">
+              <i class="fa-solid fa-map-location-dot"></i> Lihat Peta
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Checkered Motorsport Accent Banner (Persis di Bagian Bawah Gambar Referensi) -->
+    <div class="checkered-racing-bar"></div>
+
+    <!-- MODAL PEMBACA KONTEN MATERI UTUH (DAPAT DIKLIK DI SETIAP KARTU BLOG) -->
+    <div class="cyber-modal-backdrop" id="sessionModalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="cyber-modal-box">
+        <button type="button" class="btn-close-cyber-modal" id="btnCloseSessionModal" aria-label="Tutup Dialog">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-content-area" id="sessionModalContent">
+          <!-- Diisi secara dinamis melalui JavaScript -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="cyber-footer">
+    <div class="container">
+      <div class="footer-inner-grid">
+        <div>
+          <h4 class="footer-brand-title">Raniah</h4>
+          <p class="footer-brand-desc">
+            Portofolio Pribadi Mahasiswa S1 Sistem Informasi, Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA),
+            Universitas Tanjungpura (UNTAN), Pontianak.
+          </p>
+        </div>
+
+        <div class="footer-nav-links">
+          <h5>Navigasi Halaman</h5>
+          <a href="#home">Beranda Utama</a>
+          <a href="#about">Tentang Raniah</a>
+          <a href="#education">Pendidikan &amp; Keterampilan</a>
+          <a href="#partisi">Catatan PARTISI (5 Materi Lengkap)</a>
+          <a href="partisi.html">Dokumentasi Jurnal PARTISI</a>
+          <a href="#contact">Informasi Kontak</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Raniah. Sistem Informasi FMIPA UNTAN. All Rights Reserved.</p>
+        <a href="#home" class="btn-back-to-top" aria-label="Kembali ke atas">
+          <i class="fa-solid fa-arrow-up"></i> Ke Atas
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>

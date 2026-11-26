@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dokumentasi Lengkap Materi Kaderisasi PARTISI 1 &amp; 2 | Raniah - SI UNTAN</title>
+  <meta name="description"
+    content="Jurnal dan Rangkuman Lengkap Seluruh Sesi Kaderisasi PARTISI 1 & 2 Jurusan Sistem Informasi FMIPA Universitas Tanjungpura - Ditulis oleh Raniah.">
+  <meta name="author" content="Raniah">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Style -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Styling Khusus Halaman Pembaca Digital Jurnal PARTISI */
+    .partisi-doc-header {
+      background: linear-gradient(180deg, #020716 0%, #061539 100%);
+      border-bottom: 1px solid var(--border-glass);
+      padding: 3.5rem 0 3rem;
+      position: relative;
+    }
+
+    .doc-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      background: rgba(8, 24, 60, 0.7);
+      border: 1px solid var(--border-glass-bright);
+      padding: 0.5rem 1.25rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 1.5rem;
+      transition: all var(--transition-fast);
+    }
+
+    .doc-back-link:hover {
+      background: var(--blue-primary);
+      color: #ffffff;
+      box-shadow: 0 0 15px var(--neon-cyan);
+      transform: translateX(-4px);
+    }
+
+    .doc-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .doc-meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: rgba(30, 58, 138, 0.45);
+      border: 1px solid var(--border-glass);
+      color: #cbd5e1;
+      padding: 0.35rem 0.95rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .doc-meta-pill i {
+      color: var(--neon-cyan);
+    }
+
+    .doc-sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(3, 8, 24, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-glass);
+      padding: 0.85rem 0;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .doc-sticky-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .session-nav-strip {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      overflow-x: auto;
+    }
+
+    .nav-strip-item {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-cyan);
+      background: rgba(8, 24, 60, 0.6);
+      border: 1px solid var(--border-glass);
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+      transition: all var(--transition-fast);
+    }
+
+    .nav-strip-item:hover {
+      background: var(--blue-primary);
+      color: #ffffff;
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
+    }
+
+    .btn-print-doc {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--blue-primary) 0%, #0284c7 100%);
+      color: #ffffff;
+      border: 1px solid var(--neon-cyan);
+      padding: 0.45rem 1.15rem;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(14, 165, 233, 0.35);
+    }
+
+    .btn-print-doc:hover {
+      background: var(--neon-cyan);
+      color: #030712;
+      box-shadow: 0 0 20px var(--neon-cyan);
+    }
+
+    .doc-article-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 2.75rem 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 100px;
+      position: relative;
+    }
+
+    .doc-article-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--neon-cyan), transparent);
+    }
+
+    .article-top-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .stage-tag {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      background: var(--blue-primary);
+      color: #ffffff;
+      border: 1px solid var(--neon-cyan);
+      padding: 0.25rem 0.85rem;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+    }
+
+    .num-tag {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--neon-cyan);
+    }
+
+    .article-heading {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.25;
+      margin-bottom: 0.85rem;
+    }
+
+    .speaker-callout {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(4, 14, 38, 0.8);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 0.4rem 1.15rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      margin-bottom: 1.75rem;
+    }
+
+    .article-prose {
+      font-size: 1.02rem;
+      line-height: 1.85;
+      color: #cbd5e1;
+    }
+
+    .article-prose p {
+      margin-bottom: 1.35rem;
+    }
+
+    .article-prose h4 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 2rem 0 1rem;
+      padding-left: 0.85rem;
+      border-left: 4px solid var(--neon-cyan);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .article-prose ol,
+    .article-prose ul {
+      padding-left: 1.6rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .article-prose li {
+      margin-bottom: 0.85rem;
+    }
+
+    .article-prose strong {
+      color: #ffffff;
+    }
+
+    .reflection-highlight-box {
+      background: linear-gradient(135deg, rgba(8, 24, 60, 0.85) 0%, rgba(14, 165, 233, 0.12) 100%);
+      border: 1px solid var(--border-glass-bright);
+      border-left: 5px solid var(--neon-cyan);
+      border-radius: var(--radius-sm);
+      padding: 1.5rem 1.75rem;
+      margin-top: 2rem;
+    }
+
+    .reflection-highlight-box h5 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--neon-cyan);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .reflection-highlight-box p {
+      margin-bottom: 0;
+      font-style: italic;
+      color: #f1f5f9;
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Efek Animasi Garis Latar Belakang Rapi & Terstruktur (Clean Cyber Architectural Grid) -->
+  <div class="cyber-bg-lines" aria-hidden="true">
+    <!-- Garis Grid Horizontal Rapi & Simetris -->
+    <div class="cyber-line-h grid-h-1"></div>
+    <div class="cyber-line-h grid-h-2"></div>
+    <div class="cyber-line-h grid-h-3"></div>
+    <div class="cyber-line-h grid-h-4"></div>
+
+    <!-- Garis Grid Vertikal Simetris (Kiri, Poros Tengah, Kanan) -->
+    <div class="cyber-line-v grid-v-left"></div>
+    <div class="cyber-line-v grid-v-center"></div>
+    <div class="cyber-line-v grid-v-right"></div>
+
+    <!-- Pulsa Cahaya Halus Meluncur Sepanjang Jalur Garis Lurus -->
+    <div class="cyber-pulse-glow pulse-track-1"></div>
+    <div class="cyber-pulse-glow pulse-track-2"></div>
+  </div>
+
+  <!-- Header Jurnal -->
+  <header class="partisi-doc-header">
+    <div class="container">
+      <a href="index.html" class="doc-back-link">
+        <i class="fa-solid fa-arrow-left"></i> Kembali ke Portofolio Utama
+      </a>
+
+      <div style="max-width: 860px;">
+        <h1
+          style="font-family: var(--font-display); font-size: 2.8rem; font-weight: 900; color: #ffffff; line-height: 1.2;">
+          Jurnal Catatan Kaderisasi PARTISI 1 &amp; 2
+        </h1>
+        <p style="font-size: 1.08rem; color: #94a3b8; margin-top: 0.85rem; line-height: 1.7;">
+          Dokumentasi utuh seluruh materi PARTISI
+          Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) Universitas Tanjungpura. Disusun secara komprehensif
+          mulai dari keorganisasian, etika akademik, hingga pengembangan diri.
+        </p>
+
+        <div class="doc-meta-row">
+          <div class="doc-meta-pill">
+            <i class="fa-solid fa-user-pen"></i> Penulis: <strong>Raniah</strong> (H1101261024)
+          </div>
+          <div class="doc-meta-pill">
+            <i class="fa-solid fa-building-columns"></i> S1 Sistem Informasi • FMIPA UNTAN
+          </div>
+          <div class="doc-meta-pill">
+            <i class="fa-solid fa-layer-group"></i> Total: 5 Materi Pembahasan Lengkap
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Quick Nav Strip -->
+  <div class="doc-sticky-nav">
+    <div class="container doc-sticky-inner">
+      <div class="session-nav-strip">
+        <span style="font-size: 0.82rem; font-weight: 700; color: var(--neon-cyan); margin-right: 0.4rem;">
+          Navigasi Bab:
+        </span>
+        <a href="#materi-1-1" class="nav-strip-item">1. Mengenal HMSI</a>
+        <a href="#materi-1-2" class="nav-strip-item">2. Alur Pengkaderan</a>
+        <a href="#materi-1-3" class="nav-strip-item">3. Budaya &amp; Etika SI</a>
+        <a href="#materi-2-1" class="nav-strip-item">4. Public Speaking</a>
+        <a href="#materi-2-2" class="nav-strip-item">5. Pengembangan Diri</a>
+      </div>
+
+      <div>
+        <button type="button" class="btn-print-doc" onclick="window.print()">
+          <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main style="padding: 4rem 0;">
+    <div class="container">
+
+      <!-- ==================== ARTIKEL 1 ==================== -->
+      <article class="doc-article-card" id="materi-1-1">
+        <div class="article-top-badge">
+          <span class="stage-tag">PARTISI 1</span>
+          <span class="num-tag">MATERI #01</span>
+        </div>
+
+        <h2 class="article-heading">Mengenal Organisasi HMSI FMIPA Universitas Tanjungpura</h2>
+
+        <div class="speaker-callout">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <span>Pemateri: Nabil Nur Fauzan</span>
+        </div>
+
+        <div class="article-prose">
+          <h4>1. Mengenal Organisasi HMSI FMIPA Universitas Tanjungpura</h4>
+          <p>
+            Himpunan Mahasiswa Sistem Informasi (HMSI) FMIPA Universitas Tanjungpura merupakan organisasi kemahasiswaan
+            yang menjadi wadah bagi mahasiswa Program Studi Sistem Informasi untuk mengembangkan potensi, kreativitas,
+            serta kemampuan berorganisasi. HMSI didirikan pada tanggal <strong>23 Juli 2016</strong> dan secara resmi
+            diresmikan pada tanggal <strong>22 September 2016</strong>.
+          </p>
+          <p>
+            Keberadaan HMSI memiliki peran penting dalam mendukung kehidupan mahasiswa, tidak hanya dalam bidang
+            akademik, tetapi juga dalam kegiatan non-akademik. Melalui organisasi ini, mahasiswa dapat mengembangkan
+            kemampuan bekerja sama, berkomunikasi, menyampaikan pendapat, serta belajar menjadi pribadi yang memiliki
+            rasa tanggung jawab dan jiwa kepemimpinan.
+          </p>
+
+          <h4>Visi dan Misi HMSI</h4>
+          <p>
+            <strong>Visi HMSI:</strong><br>
+            Mewujudkan mahasiswa Sistem Informasi yang kreatif, inovatif, dan adaptif dalam membangun potensi akademik
+            maupun non-akademik. Visi tersebut menunjukkan harapan agar mahasiswa Sistem Informasi mampu mengikuti
+            perkembangan zaman, menghasilkan ide-ide baru, serta memiliki kemampuan untuk menghadapi berbagai tantangan.
+          </p>
+          <p>
+            <strong>Misi HMSI:</strong><br>
+            Menyediakan wadah bagi mahasiswa Sistem Informasi dalam menyalurkan minat dan bakat. Dengan demikian,
+            mahasiswa memiliki kesempatan untuk mengembangkan kemampuan dan ketertarikan mereka melalui berbagai
+            kegiatan serta program kerja organisasi.
+          </p>
+
+          <h4>Struktur Organisasi HMSI</h4>
+          <p>Dalam menjalankan berbagai kegiatan dan tanggung jawabnya, HMSI memiliki struktur organisasi yang terdiri
+            dari beberapa bagian, yaitu:</p>
+          <ol>
+            <li><strong>Badan Pengawas:</strong> Berperan dalam mengawasi dan mengevaluasi jalannya organisasi agar
+              tetap sesuai dengan aturan serta tujuan yang telah ditetapkan.</li>
+            <li><strong>Ketua Umum:</strong> Memimpin organisasi, mengoordinasikan setiap bagian, serta mengambil
+              keputusan yang berkaitan dengan keberlangsungan organisasi.</li>
+            <li><strong>Sekretaris:</strong> Mengelola administrasi organisasi, menyusun surat-menyurat, mencatat hasil
+              rapat, serta mengatur berbagai dokumen penting.</li>
+            <li><strong>Bendahara Umum:</strong> Mengelola keuangan organisasi, mencatat pemasukan dan pengeluaran,
+              serta memastikan penggunaan dana dilakukan secara transparan dan bertanggung jawab.</li>
+            <li><strong>Staff Divisi:</strong> Membantu menjalankan berbagai program kerja sesuai dengan bidang dan
+              tugas masing-masing divisi.</li>
+            <li><strong>Dewan Pembimbing:</strong> Memberikan arahan, masukan, serta bimbingan agar kegiatan dan
+              pengelolaan organisasi dapat berjalan dengan baik.</li>
+          </ol>
+          <p>
+            Melalui keberadaan HMSI, mahasiswa Sistem Informasi diharapkan tidak hanya memperoleh pengetahuan di dalam
+            perkuliahan, tetapi juga pengalaman berorganisasi yang dapat menjadi bekal untuk kehidupan profesional di
+            masa depan.
+          </p>
+
+          <div class="reflection-highlight-box">
+            <h5><i class="fa-solid fa-lightbulb"></i> Refleksi &amp; Pemahaman Mahasiswa:</h5>
+            <p>
+              "HMSI adalah wadah rumah kita bersama di Sistem Informasi UNTAN. Struktur kepengurusan yang tertata
+              memberikan pemahaman bahwa setiap peran memiliki kontribusi krusial dalam memajukan jurusan dan membimbing
+              mahasiswa menjadi pribadi adaptif."
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== ARTIKEL 2 ==================== -->
+      <article class="doc-article-card" id="materi-1-2">
+        <div class="article-top-badge">
+          <span class="stage-tag">PARTISI 1</span>
+          <span class="num-tag">MATERI #02</span>
+        </div>
+
+        <h2 class="article-heading">Alur Pengkaderan Mahasiswa Sistem Informasi</h2>
+
+        <div class="speaker-callout">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <span>Pemateri: Syukri Mar-Am, S.Kom</span>
+        </div>
+
+        <div class="article-prose">
+          <p>
+            Pengkaderan atau kaderisasi merupakan salah satu proses penting dalam kehidupan organisasi kemahasiswaan.
+            Dalam lingkungan Program Studi Sistem Informasi, kaderisasi menjadi proses pembinaan yang bertujuan untuk
+            membentuk mahasiswa agar memiliki pemahaman, sikap, serta tanggung jawab sebagai bagian dari lingkungan
+            akademik dan organisasi.
+          </p>
+          <p>
+            Kaderisasi bukan sekadar kegiatan pengenalan organisasi, tetapi juga menjadi sarana untuk membangun
+            karakter, meningkatkan kemampuan diri, serta menanamkan nilai-nilai yang perlu dijaga oleh setiap mahasiswa.
+            Melalui proses ini, mahasiswa diharapkan dapat mengenal lingkungan kampus dan organisasi lebih dalam,
+            sekaligus mempersiapkan diri untuk berkontribusi secara aktif.
+          </p>
+
+          <h4>Mengapa Kaderisasi Diperlukan?</h4>
+          <p>Kaderisasi memiliki beberapa tujuan dan alasan penting dalam kehidupan mahasiswa, di antaranya:</p>
+          <ol>
+            <li><strong>Pengarahan dan Orientasi:</strong> Kaderisasi membantu mahasiswa mengenal lingkungan
+              perkuliahan, organisasi, serta berbagai aturan dan nilai yang berlaku. Dengan adanya pengarahan, mahasiswa
+              memiliki gambaran mengenai peran dan tanggung jawabnya sebagai mahasiswa Sistem Informasi.</li>
+            <li><strong>Wadah untuk Tumbuh dan Berkembang:</strong> Melalui kaderisasi, mahasiswa mendapatkan kesempatan
+              untuk mengembangkan kemampuan diri, baik dalam berkomunikasi, bekerja sama, berpikir kritis, maupun
+              berorganisasi. Proses ini juga membantu mahasiswa membangun rasa percaya diri dan kepemimpinan.</li>
+            <li><strong>Menjaga Nilai-Nilai yang Telah Dibangun:</strong> Kaderisasi berperan dalam meneruskan nilai,
+              budaya, serta tujuan organisasi kepada generasi mahasiswa berikutnya. Dengan begitu, nilai-nilai positif
+              yang telah dibangun dapat terus dipertahankan dan dikembangkan.</li>
+            <li><strong>Memiliki Kedudukan dan Landasan Legalitas:</strong> Pelaksanaan kaderisasi memiliki dasar dan
+              pedoman yang menjadi acuan dalam proses pembinaan mahasiswa. Beberapa pedoman yang berkaitan dengan hal
+              ini antara lain pedoman FMIPA Universitas Tanjungpura, buku pedoman HMSI, serta gerbang PARTISI sebagai
+              bagian dari proses kaderisasi mahasiswa Sistem Informasi.</li>
+            <li><strong>Persyaratan Akademik:</strong> Kaderisasi juga memiliki keterkaitan dengan persyaratan akademik
+              mahasiswa, salah satunya sebagai syarat untuk mendaftar seminar proposal. Hal ini menunjukkan bahwa proses
+              kaderisasi tidak hanya berkaitan dengan pengembangan organisasi, tetapi juga memiliki hubungan dengan
+              perjalanan akademik mahasiswa.</li>
+          </ol>
+
+          <h4>Alur Kaderisasi PARTISI</h4>
+          <p>Dalam pelaksanaannya, proses kaderisasi PARTISI terdiri dari empat tahapan utama yang dilakukan secara
+            bertahap, yaitu:</p>
+          <ul>
+            <li><strong>Orientasi:</strong> Tahap awal untuk memperkenalkan mahasiswa pada lingkungan Sistem Informasi,
+              organisasi HMSI, serta tujuan dan nilai-nilai yang menjadi dasar kaderisasi.</li>
+            <li><strong>Pembinaan:</strong> Tahap pengembangan diri melalui pemberian materi, arahan, dan berbagai
+              kegiatan yang bertujuan meningkatkan pengetahuan, sikap, serta kemampuan mahasiswa.</li>
+            <li><strong>Evaluasi:</strong> Tahap untuk menilai pemahaman dan perkembangan mahasiswa selama mengikuti
+              proses kaderisasi. Evaluasi juga menjadi sarana untuk mengetahui hal-hal yang perlu diperbaiki dan
+              dikembangkan.</li>
+            <li><strong>Pengukuhan:</strong> Tahap akhir sebagai bentuk pengesahan bahwa mahasiswa telah menyelesaikan
+              rangkaian proses kaderisasi sesuai dengan ketentuan yang berlaku.</li>
+          </ul>
+
+          <h4>Pentingnya Kaderisasi bagi Mahasiswa Sistem Informasi</h4>
+          <p>
+            Melalui proses kaderisasi, mahasiswa diharapkan tidak hanya mengenal organisasi dan lingkungan kampus,
+            tetapi juga mampu membangun karakter yang disiplin, bertanggung jawab, serta memiliki rasa kebersamaan.
+            Kaderisasi menjadi langkah awal bagi mahasiswa untuk memahami perannya dalam lingkungan akademik maupun
+            organisasi.
+          </p>
+          <p>
+            Dengan demikian, kaderisasi PARTISI bukan hanya sebuah rangkaian kegiatan yang harus diselesaikan, melainkan
+            juga proses pembelajaran dan pengembangan diri yang dapat memberikan bekal bagi mahasiswa selama menjalani
+            kehidupan perkuliahan.
+          </p>
+
+          <div class="reflection-highlight-box">
+            <h5><i class="fa-solid fa-lightbulb"></i> Refleksi &amp; Pemahaman Mahasiswa:</h5>
+            <p>
+              "Kaderisasi PARTISI adalah proses pematangan kepribadian. Empat tahapan dari Orientasi hingga Pengukuhan
+              membimbing kita agar siap menghadapi dinamika akademik, membangun solidaritas angkatan, dan memenuhi
+              prasyarat menuju kelulusan sarjana."
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== ARTIKEL 3 ==================== -->
+      <article class="doc-article-card" id="materi-1-3">
+        <div class="article-top-badge">
+          <span class="stage-tag">PARTISI 1</span>
+          <span class="num-tag">MATERI #03</span>
+        </div>
+
+        <h2 class="article-heading">Budaya Kampus, Etika, dan Tanggung Jawab Akademik dalam Sistem Informasi</h2>
+
+        <div class="speaker-callout">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <span>Pemateri: Devi Gusmita, S.Kom., M.Kom</span>
+        </div>
+
+        <div class="article-prose">
+          <p>
+            Budaya kampus merupakan salah satu aspek penting dalam membentuk karakter mahasiswa selama menjalani
+            kehidupan perkuliahan. Budaya kampus tidak hanya berkaitan dengan kegiatan belajar mengajar, tetapi juga
+            mencakup bagaimana mahasiswa menerapkan etika, sopan santun, kedisiplinan, serta tanggung jawab dalam
+            lingkungan akademik.
+          </p>
+          <p>
+            Sebagai mahasiswa Sistem Informasi, penerapan budaya kampus menjadi hal yang perlu diperhatikan karena
+            bidang ini tidak hanya mempelajari teknologi, tetapi juga melibatkan manusia sebagai pengguna dan pengelola
+            sistem. Oleh karena itu, mahasiswa perlu memahami bahwa kemampuan akademik dan keterampilan teknologi harus
+            diimbangi dengan sikap yang baik serta rasa tanggung jawab.
+          </p>
+
+          <h4>Apa itu Sistem Informasi?</h4>
+          <p>
+            <strong>Sistem Informasi</strong> merupakan perpaduan antara manusia, data, teknologi, dan prosedur yang
+            saling berhubungan untuk mengumpulkan, mengolah, menyimpan, serta menyebarkan informasi. Informasi yang
+            dihasilkan kemudian dapat digunakan untuk membantu proses pengambilan keputusan dalam suatu organisasi
+            maupun perusahaan.
+          </p>
+          <p>
+            Dalam penerapannya, Sistem Informasi tidak hanya berfokus pada penggunaan komputer atau pembuatan aplikasi.
+            Ada keterlibatan manusia, proses bisnis, dan pengelolaan data yang saling mendukung agar sistem dapat
+            berjalan secara efektif dan memberikan manfaat bagi penggunanya.
+          </p>
+
+          <h4>Pentingnya Etika dalam Profesi Sistem Informasi</h4>
+          <p>
+            Etika merupakan salah satu aspek penting yang harus dimiliki oleh seseorang yang bekerja maupun berkarier di
+            bidang Sistem Informasi. Hal ini dikarenakan seorang profesional SI dapat berhubungan langsung dengan
+            berbagai informasi dan data yang dimiliki oleh individu maupun organisasi. Beberapa prinsip etika yang perlu
+            diterapkan antara lain:
+          </p>
+          <ol>
+            <li><strong>Menghindari Tindakan yang Merugikan:</strong> Sistem atau teknologi yang dikembangkan harus
+              memberikan manfaat bagi penggunanya dan tidak menimbulkan kerugian. Seorang pengembang sistem perlu
+              mempertimbangkan keamanan, kenyamanan, serta dampak dari teknologi yang dibuat.</li>
+            <li><strong>Jujur dan Dapat Dipercaya:</strong> Kejujuran merupakan dasar penting dalam mengelola informasi.
+              Data yang digunakan maupun dihasilkan harus sesuai dengan keadaan sebenarnya dan tidak boleh dimanipulasi
+              demi kepentingan pribadi atau pihak tertentu.</li>
+            <li><strong>Menghormati Privasi:</strong> Setiap individu memiliki hak atas informasi pribadinya. Oleh
+              karena itu, penggunaan data pengguna harus dilakukan dengan izin dan tujuan yang jelas. Data pribadi tidak
+              boleh disalahgunakan untuk kepentingan yang tidak semestinya.</li>
+            <li><strong>Menjaga Kerahasiaan:</strong> Seorang profesional Sistem Informasi harus mampu menjaga informasi
+              yang bersifat rahasia agar tidak diketahui atau disebarluaskan kepada pihak yang tidak memiliki wewenang.
+              Hal ini penting untuk mempertahankan kepercayaan pengguna maupun organisasi.</li>
+          </ol>
+
+          <h4>Penerapan Etika dalam Kehidupan Mahasiswa</h4>
+          <p>
+            Prinsip etika tersebut sebenarnya tidak hanya berlaku ketika seseorang sudah bekerja sebagai profesional
+            Sistem Informasi, tetapi juga perlu diterapkan sejak masih menjadi mahasiswa.
+          </p>
+          <p>
+            Contohnya adalah mengerjakan tugas secara jujur tanpa melakukan plagiarisme, tidak menyebarkan informasi
+            pribadi milik orang lain, menghargai pendapat teman ketika berdiskusi, serta menggunakan teknologi secara
+            bijak dan bertanggung jawab.
+          </p>
+          <p>
+            Dengan memahami dan menerapkan etika sejak dini, mahasiswa Sistem Informasi dapat membangun kebiasaan
+            positif yang nantinya berguna dalam dunia kerja. Sebab, seorang profesional yang baik bukan hanya dinilai
+            dari kemampuan teknisnya, tetapi juga dari integritas, tanggung jawab, dan cara mereka menggunakan teknologi
+            untuk memberikan manfaat bagi orang lain.
+          </p>
+
+          <div class="reflection-highlight-box">
+            <h5><i class="fa-solid fa-lightbulb"></i> Refleksi &amp; Pemahaman Mahasiswa:</h5>
+            <p>
+              "Keahlian teknis tanpa etika dapat membahayakan. Sebagai calon sarjana Sistem Informasi, integritas
+              menjaga data, menolak manipulasi, dan menghormati privasi orang lain adalah pilar utama reputasi
+              profesional kita."
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== ARTIKEL 4 ==================== -->
+      <article class="doc-article-card" id="materi-2-1">
+        <div class="article-top-badge">
+          <span class="stage-tag" style="background: #0284c7;">PARTISI 2</span>
+          <span class="num-tag">MATERI #01</span>
+        </div>
+
+        <h2 class="article-heading">Public Speaking dan Teknik Komunikasi yang Efektif</h2>
+
+        <div class="speaker-callout">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <span>Pemateri: Irwansyah</span>
+        </div>
+
+        <div class="article-prose">
+          <p>
+            Public speaking merupakan kemampuan seseorang dalam menyampaikan informasi, gagasan, maupun pendapat kepada
+            orang lain secara lisan di hadapan audiens. Kemampuan ini menjadi salah satu keterampilan penting yang perlu
+            dimiliki oleh mahasiswa, terutama dalam lingkungan perkuliahan dan organisasi.
+          </p>
+          <p>
+            Sebagai mahasiswa, kemampuan public speaking dapat digunakan dalam berbagai situasi, seperti menyampaikan
+            pendapat ketika berdiskusi, melakukan presentasi tugas, menjadi moderator, hingga berbicara di hadapan
+            banyak orang dalam suatu kegiatan. Oleh karena itu, kemampuan berbicara di depan umum perlu dilatih agar
+            seseorang dapat menyampaikan pesan dengan jelas, terstruktur, dan mudah dipahami oleh pendengar.
+          </p>
+          <p>
+            Dalam materi ini, dijelaskan beberapa teknik dasar yang perlu diperhatikan ketika melakukan public speaking,
+            mulai dari pelafalan kata, penggunaan mikrofon, intonasi suara, hingga gestur tubuh.
+          </p>
+
+          <h4>Teknik Dasar dalam Public Speaking</h4>
+          <p>Terdapat beberapa aspek yang perlu diperhatikan untuk menunjang kemampuan berbicara di depan umum, di
+            antaranya:</p>
+          <ol>
+            <li><strong>Pelafalan Huruf dan Kata:</strong> Pelafalan merupakan cara seseorang mengucapkan huruf, kata,
+              maupun kalimat ketika berbicara. Pengucapan yang jelas dan tepat dapat membantu audiens memahami informasi
+              yang disampaikan. Oleh karena itu, seorang pembicara perlu memperhatikan artikulasi agar kata-kata yang
+              diucapkan tidak terdengar samar atau sulit dimengerti.</li>
+            <li><strong>Teknik Memegang Mikrofon:</strong> Penggunaan mikrofon juga menjadi hal penting dalam kegiatan
+              public speaking. Mikrofon perlu dipegang dengan posisi dan jarak yang sesuai agar suara dapat terdengar
+              dengan jelas oleh audiens. Selain itu, pembicara perlu menghindari kebiasaan menutup bagian kepala
+              mikrofon atau memegangnya terlalu jauh dari mulut karena dapat memengaruhi kualitas suara yang dihasilkan.
+            </li>
+            <li><strong>Intonasi Suara:</strong> Intonasi merupakan tinggi rendahnya nada suara ketika seseorang
+              berbicara. Penggunaan intonasi yang tepat dapat membuat penyampaian materi menjadi lebih menarik dan tidak
+              monoton. Pembicara perlu menyesuaikan intonasi dengan isi pembicaraan agar bagian informasi yang penting
+              dapat lebih mudah diperhatikan oleh audiens.</li>
+            <li><strong>Gestur Tubuh:</strong> Gestur tubuh merupakan bentuk komunikasi nonverbal yang mendukung
+              penyampaian pesan secara lisan. Gerakan tangan, posisi tubuh, ekspresi wajah, serta kontak mata dapat
+              membantu pembicara menyampaikan informasi dengan lebih meyakinkan. Gestur yang tepat juga dapat
+              menunjukkan rasa percaya diri dan membantu membangun interaksi dengan audiens.</li>
+          </ol>
+
+          <h4>Pentingnya Kemampuan Public Speaking bagi Mahasiswa</h4>
+          <p>
+            Kemampuan public speaking tidak hanya dibutuhkan oleh seseorang yang berprofesi sebagai pembicara atau
+            pembawa acara, tetapi juga memiliki manfaat dalam kehidupan sehari-hari mahasiswa.
+          </p>
+          <p>
+            Melalui kemampuan ini, mahasiswa dapat lebih percaya diri ketika menyampaikan pendapat, mengemukakan ide,
+            serta berkomunikasi dengan orang lain. Selain itu, public speaking juga membantu mahasiswa dalam
+            mengembangkan kemampuan berpikir secara terstruktur karena informasi yang disampaikan perlu disusun agar
+            mudah dipahami oleh pendengar.
+          </p>
+          <p>
+            Dalam lingkungan organisasi, kemampuan public speaking menjadi salah satu keterampilan yang mendukung
+            kelancaran koordinasi, penyampaian informasi, dan pelaksanaan berbagai kegiatan. Dengan demikian, kemampuan
+            berbicara di depan umum perlu terus dilatih dan dikembangkan agar mahasiswa mampu berkomunikasi secara
+            efektif dalam berbagai situasi.
+          </p>
+
+          <div class="reflection-highlight-box">
+            <h5><i class="fa-solid fa-lightbulb"></i> Refleksi &amp; Pemahaman Mahasiswa:</h5>
+            <p>
+              "Public speaking bukan bakat bawaan, melainkan kebiasaan yang dilatih. Dengan menguasai artikulasi,
+              intonasi, penguasaan mikrofon, dan bahasa tubuh, kita dapat mempresentasikan rancangan sistem dan ide
+              inovasi dengan percaya diri."
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== ARTIKEL 5 ==================== -->
+      <article class="doc-article-card" id="materi-2-2">
+        <div class="article-top-badge">
+          <span class="stage-tag" style="background: #0284c7;">PARTISI 2</span>
+          <span class="num-tag">MATERI #02</span>
+        </div>
+
+        <h2 class="article-heading">Pengembangan Diri, Pengenalan Potensi, dan Kesehatan Mental</h2>
+
+        <div class="speaker-callout">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <span>Pemateri: Fitri</span>
+        </div>
+
+        <div class="article-prose">
+          <p>
+            Pengembangan diri merupakan proses mengenali, memahami, serta meningkatkan kemampuan dan potensi yang
+            dimiliki oleh setiap individu. Dalam kehidupan mahasiswa, pengembangan diri menjadi hal penting karena masa
+            perkuliahan merupakan salah satu tahap untuk membentuk karakter, meningkatkan kemampuan, serta mempersiapkan
+            diri dalam menghadapi berbagai tantangan.
+          </p>
+          <p>
+            Selain kemampuan akademik, mahasiswa juga perlu memiliki pemahaman terhadap kondisi diri sendiri, termasuk
+            kelebihan, kekurangan, ketakutan, serta hal-hal yang dapat memengaruhi perkembangan pribadi. Dengan
+            mengenali diri sendiri, seseorang dapat mengetahui hal-hal yang perlu dipertahankan maupun diperbaiki agar
+            dapat berkembang menjadi pribadi yang lebih baik.
+          </p>
+
+          <h4>Mengenali Diri Sendiri melalui Refleksi Diri</h4>
+          <p>
+            Salah satu kegiatan yang dilakukan dalam materi ini adalah <strong>pengisian kompas pemetaan potensi
+              diri</strong>. Kegiatan
+            tersebut merupakan bentuk refleksi diri yang bertujuan membantu peserta mengenali kondisi psikologis,
+            hambatan, serta potensi yang dimiliki.
+          </p>
+          <p>
+            Melalui kegiatan ini, peserta diajak untuk memahami berbagai aspek dalam dirinya, seperti ketakutan
+            terbesar, rasa tidak percaya diri, cara menghadapi permasalahan, serta langkah-langkah yang dapat dilakukan
+            untuk mengatasi hambatan tersebut.
+          </p>
+          <p>
+            Refleksi diri juga membantu seseorang dalam mengenali hal-hal yang selama ini mungkin belum disadari. Dengan
+            memahami kondisi diri sendiri, seseorang dapat menentukan langkah pengembangan yang lebih sesuai dengan
+            kebutuhan dan kemampuannya.
+          </p>
+
+          <h4>Pentingnya Mengenali Kondisi Psikologis</h4>
+          <p>
+            Mengenali kondisi psikologis merupakan salah satu langkah penting dalam proses pengembangan diri. Setiap
+            individu memiliki pengalaman, ketakutan, dan tantangan yang berbeda-beda. Oleh karena itu, seseorang perlu
+            memahami kondisi dirinya sendiri tanpa harus selalu membandingkan kemampuan atau pencapaiannya dengan orang
+            lain.
+          </p>
+          <p>
+            Rasa takut dan tidak percaya diri merupakan hal yang dapat dialami oleh siapa saja. Namun, hal tersebut
+            tidak seharusnya menjadi alasan untuk berhenti mencoba atau menghambat perkembangan diri. Dengan memahami
+            sumber permasalahan dan mencari cara untuk mengatasinya, seseorang dapat belajar menghadapi tantangan dengan
+            lebih baik.
+          </p>
+          <p>
+            Selain itu, kemampuan mengenali diri sendiri juga membantu seseorang dalam menentukan keputusan, membangun
+            hubungan dengan orang lain, serta memahami batas kemampuan yang dimiliki.
+          </p>
+
+          <h4>Pentingnya Pengembangan Diri bagi Mahasiswa</h4>
+          <p>
+            Sebagai mahasiswa, pengembangan diri tidak hanya berkaitan dengan peningkatan kemampuan akademik, tetapi
+            juga mencakup perkembangan mental, emosional, dan sosial. Mahasiswa akan menghadapi berbagai situasi baru,
+            seperti lingkungan pertemanan yang berbeda, tuntutan perkuliahan, kegiatan organisasi, serta tanggung jawab
+            yang semakin besar.
+          </p>
+          <p>
+            Melalui pengenalan diri, mahasiswa diharapkan mampu memahami potensi dan kekurangan yang dimiliki, mengelola
+            rasa tidak percaya diri, serta menentukan langkah yang tepat untuk menghadapi berbagai tantangan.
+          </p>
+          <p>
+            Dengan demikian, kegiatan refleksi diri dapat menjadi salah satu sarana untuk membantu mahasiswa lebih
+            memahami dirinya sendiri. Pemahaman tersebut diharapkan menjadi dasar dalam membangun kepercayaan diri,
+            mengembangkan potensi, serta menjalani kehidupan perkuliahan dengan lebih terarah.
+          </p>
+
+          <div class="reflection-highlight-box">
+            <h5><i class="fa-solid fa-lightbulb"></i> Refleksi &amp; Pemahaman Mahasiswa:</h5>
+            <p>
+              "Kesehatan mental dan pengenalan diri adalah fondasi utama keberhasilan studi. Jangan membandingkan
+              perjalanan kita dengan orang lain; kenali kompas diri kita, peluk kekurangan, dan terus kembangkan potensi
+              terbaik kita secara konsisten."
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Checkered Bar -->
+  <div class="checkered-racing-bar"></div>
+
+  <!-- Footer -->
+  <footer class="cyber-footer">
+    <div class="container">
+      <div class="footer-inner-grid">
+        <div>
+          <h4 class="footer-brand-title">Raniah</h4>
+          <p class="footer-brand-desc">
+            Dokumentasi Jurnal Resmi Rangkuman Materi Kaderisasi PARTISI 1 &amp; 2 Mahasiswa S1 Sistem Informasi FMIPA
+            Universitas Tanjungpura.
+          </p>
+        </div>
+
+        <div class="footer-nav-links">
+          <h5>Navigasi Cepat</h5>
+          <a href="index.html#home">Beranda Portofolio</a>
+          <a href="index.html#about">Tentang Saya</a>
+          <a href="index.html#education">Riwayat Pendidikan</a>
+          <a href="index.html#partisi">Blog Materi PARTISI</a>
+          <a href="index.html#contact">Kontak Mahasiswa</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Raniah. Sistem Informasi FMIPA UNTAN. All Rights Reserved.</p>
+        <a href="#" class="btn-back-to-top" aria-label="Kembali ke atas">
+          <i class="fa-solid fa-arrow-up"></i> Ke Atas
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
